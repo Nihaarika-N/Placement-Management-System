@@ -1,0 +1,9 @@
+# Notification Templates
+
+[STUDENT_ALERTS]
+APPLICATION_RECEIVED: Your application for {job} has been received.
+SHORTLISTED: You have been shortlisted for {job}.
+INTERVIEW_SLOT: Your interview is scheduled for {slot}.
+
+[RECRUITER_ALERTS]
+NEW_APPLICANT: A new eligible applicant has applied to {job}.
