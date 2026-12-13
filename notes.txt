@@ -1,0 +1,4 @@
+# Administrator Notes
+- Repository managed by the Version Control Administrator.
+- All sample records use synthetic placeholder data.
+- Workflow: feature branches -> review -> merge into main.
