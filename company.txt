@@ -1,0 +1,15 @@
+# Company and Job Posting Records
+Module Owner: Developer 2
+
+[RECRUITER_DIRECTORY]
+CMP201 | TechNova Solutions | Sector: Software | Contact: hr@technova.example
+CMP202 | DataBridge Analytics | Sector: Analytics | Contact: talent@databridge.example
+CMP203 | CloudEdge Systems | Sector: Cloud | Contact: jobs@cloudedge.example
+
+[JOB_POSTINGS]
+JOB01 | CMP201 | Software Engineer | CTC: 8 LPA | Min_CGPA: 7.00
+JOB02 | CMP202 | Data Analyst | CTC: 7 LPA | Min_CGPA: 7.00
+JOB03 | CMP203 | Cloud Engineer | CTC: 9 LPA | Min_CGPA: 7.50
+
+[POSTING_WORKFLOW]
+Draft > Admin Review > Published > Closed
