@@ -14,8 +14,8 @@ Registration_Window_Days: 30
 Late_Registration_Fee: NONE
 
 [ELIGIBILITY_CRITERIA]
-Minimum_CGPA: 6.50
-Max_Active_Backlogs: 1
+Minimum_CGPA: 7.00
+Max_Active_Backlogs: 0
 Mandatory_Attendance_Pct: 75
 Resume_Verification_Required: YES
 Placement_Policy_Accepted: YES
