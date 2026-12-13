@@ -15,3 +15,4 @@ JOB03 | CMP203 | Cloud Engineer | CTC: 9 LPA | Min_CGPA: 7.50
 Draft > Admin Review > Published > Closed
 CMP204 | NovaCloud AI | Sector: AI | Contact: recruit@novacloud.example
 Pre_Placement_Talk_Attendance: REQUIRED
+Offer_Acceptance_Window_Hours: 48
