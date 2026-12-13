@@ -1,0 +1,12 @@
+# Placement Application and Eligibility Verification
+Module Owner: Developer 3
+
+[APPLICATION_QUEUE]
+APP501 | Student: STU101 | Job: JOB01 | Applied_On: 2026-09-01 | Stage: Applied
+APP502 | Student: STU102 | Job: JOB02 | Applied_On: 2026-09-02 | Stage: Shortlisted
+APP503 | Student: STU104 | Job: JOB03 | Applied_On: 2026-09-02 | Stage: Applied
+
+[VERIFICATION_RULES]
+Check_CGPA_Threshold: ENABLED
+Check_Active_Backlogs: ENABLED
+Check_Branch_Match: ENABLED
