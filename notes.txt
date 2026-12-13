@@ -3,3 +3,4 @@
 - All sample records use synthetic placeholder data.
 - Workflow: feature branches -> review -> merge into main.
 - Application Form Fix: allow 2-decimal CGPA precision (e.g. 8.65) in the application form.
+- Release readiness milestone: v1.0.0 stable candidate.
